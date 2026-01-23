@@ -17,7 +17,7 @@ This website showcases the Coding Club's mission, events, projects, and team. It
 - **Fast Performance**
 
 
-  ### 2. **About **
+  ### 2. About 
    - Club vision and mission statements
    - List of core activities
    - Values section
